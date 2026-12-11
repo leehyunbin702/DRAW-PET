@@ -1,0 +1,13 @@
+{
+  "name": "drawpet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "드로우펫 — 게임 페이지와 실시간 대전 서버 (추가 패키지 없음)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
